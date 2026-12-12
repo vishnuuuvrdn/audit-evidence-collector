@@ -1,0 +1,9 @@
+{
+  "name": "audit-evidence-collector",
+  "version": "1.0.0",
+  "description": "Collects change-management audit evidence (PR approvals, branch protection) from GitHub using the REST API",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
